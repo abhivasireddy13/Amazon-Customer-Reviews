@@ -1,0 +1,24 @@
+# core API
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.9.2
+
+# frontend
+streamlit==1.40.2
+pandas==2.2.3
+requests==2.32.3
+
+# sentiment models
+vaderSentiment==3.3.2
+scikit-learn==1.5.2
+numpy==1.26.4
+
+# transformer model
+# torch is a big install — if you're on CPU only, consider torch==2.5.1+cpu
+# see https://pytorch.org/get-started/locally/ for platform-specific install
+torch==2.5.1
+transformers==4.46.3
+tokenizers==0.20.3
+
+# HuggingFace caching / offline mode
+huggingface-hub==0.26.2
